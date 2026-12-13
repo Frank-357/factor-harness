@@ -1,0 +1,17 @@
+{
+  "splits": {
+    "discovery": ["2021-01-01", "2021-12-31"],
+    "validation": ["2022-01-01", "2022-12-31"],
+    "holdout": ["2023-01-01", "2023-12-31"]
+  },
+  "horizon_days": 5,
+  "min_stocks": 30,
+  "discovery_t_min": 2.0,
+  "validation_t_min": 2.0,
+  "holdout_t_min": 1.5,
+  "max_abs_corr": 0.7,
+  "holdout_budget": 12,
+  "quantile": 0.2,
+  "cost_bps_per_side": 5.0,
+  "alpha_t_min": 2.0
+}
